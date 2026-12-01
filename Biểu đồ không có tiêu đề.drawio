@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36" pages="8">
+<mxfile host="app.diagrams.net" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36" pages="10">
   <diagram name="High Level Design" id="fc2ac565-0d4e-3f0d-88b0-a54af1634ed7">
     <mxGraphModel dx="3318" dy="1872" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1.5" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
       <root>
@@ -1656,7 +1656,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="cXsqw_KKIs459Emynmig" name="CIC_F16">
-    <mxGraphModel dx="1884" dy="946" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1785,6 +1785,217 @@
         </mxCell>
         <mxCell id="leg-3-t" parent="JMNjeNfJJk89CWYt35SR-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#334155;" value="Thành phần giữ nguyên cơ chế" vertex="1">
           <mxGeometry height="30" width="260" x="586" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rpXWBLOxV8OaFpY8RJNI" name="EW binding">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="asis-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="320" width="1520" x="30" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-pill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#64748B;strokeColor=none;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" value="HIỆN TRẠNG (As-Is) — Lấy cả 3 điểm EW từ bảng đầu vào EB_BATCH" vertex="1">
+          <mxGeometry height="34" width="560" x="50" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="a-src" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FEF2F2;strokeColor=#EF4444;strokeWidth=2;dashed=1;spacing=12;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 17px; color: #991B1B;&quot;&gt;Bảng nguồn: EB_BATCH&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #FECACA; margin: 8px 0;&quot;&gt;&lt;div style=&quot;font-family: Courier New, monospace; font-size: 14px; color: #7F1D1D; text-align: left; line-height: 1.65;&quot;&gt;• EW_CLASS_T&lt;br&gt;• EW_CLASS_T1&lt;br&gt;• EW_CLASS_T2&lt;/div&gt;" vertex="1">
+          <mxGeometry height="226" width="260" x="50" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="a-src-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#EF4444;strokeColor=none;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#FFFFFF;" value="NGUỒN CŨ" vertex="1">
+          <mxGeometry height="26" width="94" x="206" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="a-batch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.8;spacing=12;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 17px; color: #0F172A;&quot;&gt;Java Spring Batch&lt;br&gt;→ EB_DMPS_REQUEST&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #E2E8F0; margin: 8px 0;&quot;&gt;&lt;div style=&quot;font-size: 14px; color: #334155; text-align: left; line-height: 1.55;&quot;&gt;Build JSON đầu vào, map đủ 3 trường từ &lt;b&gt;EB_BATCH&lt;/b&gt;:&lt;br&gt;&lt;code style=&quot;font-size: 13px;&quot;&gt;EWData.ewClassT&lt;/code&gt;&lt;br&gt;&lt;code style=&quot;font-size: 13px;&quot;&gt;EWData.ewClassT1&lt;/code&gt;&lt;br&gt;&lt;code style=&quot;font-size: 13px;&quot;&gt;EWData.ewClassT2&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="226" width="320" x="360" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="a-dmps-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EEF2F7;strokeColor=#94A3B8;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry height="240" width="800" x="730" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="a-dmps-lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#334155;" value="Job DMPS (Pipeline phê duyệt Batch EB)" vertex="1">
+          <mxGeometry height="28" width="400" x="750" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="a-model" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: #0F172A;&quot;&gt;1. Chấm điểm Mô hình&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #E2E8F0; margin: 6px 0;&quot;&gt;&lt;span style=&quot;font-size: 13.5px; color: #334155;&quot;&gt;Chấm mô hình Early Warning (EW) → lưu bảng &lt;b&gt;DE_MODEL_EW_EB_RESULT&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="176" width="240" x="750" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="a-policy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: rgb(15, 23, 42);&quot;&gt;2. Duyệt Policy&lt;/b&gt;&lt;hr style=&quot;border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(226, 232, 240) currentcolor currentcolor; border-image: none; margin: 6px 0px;&quot;&gt;&lt;font color=&quot;#334155&quot;&gt;&lt;span style=&quot;font-size: 13.5px;&quot;&gt;Thực hiện chạy qua các Rule Policy để sản xuất các Lead Rà soát/ Tái cấp&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="176" width="240" x="1038" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="a-result" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: #0F172A;&quot;&gt;3. Kết quả cuối&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #E2E8F0; margin: 6px 0;&quot;&gt;&lt;span style=&quot;font-size: 13.5px; color: #334155;&quot;&gt;Lưu kết quả phê duyệt Batch EB&lt;/span&gt;" vertex="1">
+          <mxGeometry height="176" width="188" x="1322" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="a-arr1" edge="1" parent="1" source="a-src" style="endArrow=classic;html=1;strokeColor=#EF4444;strokeWidth=2.5;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a-batch" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-arr2" edge="1" parent="1" source="a-batch" style="endArrow=classic;html=1;strokeColor=#64748B;strokeWidth=2.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a-dmps-bg" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-arr3" edge="1" parent="1" source="a-model" style="endArrow=classic;html=1;strokeColor=#64748B;strokeWidth=2.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a-policy" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-arr4" edge="1" parent="1" source="a-policy" style="endArrow=classic;html=1;strokeColor=#64748B;strokeWidth=2.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a-result" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#ECFDF5;strokeColor=#6EE7B7;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="424" width="1520" x="30" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-pill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" value="SAU CR (To-Be) — Lấy T-1, T-2 từ DE_MODEL_EW_EB_RESULT &amp; Map ewClassT trên DMPS" vertex="1">
+          <mxGeometry height="34" width="740" x="50" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="t-src-old" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 15.5px; color: #64748B;&quot;&gt;Bảng EB_BATCH&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 13.5px; color: #64748B;&quot;&gt;Ngừng lấy 3 cột EW_CLASS_T / T1 / T2&lt;/span&gt;" vertex="1">
+          <mxGeometry height="84" width="260" x="50" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="t-src-new" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#D1FAE5;strokeColor=#059669;strokeWidth=2.5;spacing=12;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: #065F46;&quot;&gt;DE_MODEL_EW_EB_RESULT&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #A7F3D0; margin: 8px 0;&quot;&gt;&lt;div style=&quot;font-size: 14px; color: #064E3B; text-align: left; line-height: 1.55;&quot;&gt;Lấy kết quả chấm điểm EW đã chạy của các kỳ trước:&lt;br&gt;• &lt;b&gt;Tháng T-1&lt;/b&gt; → ewClassT1&lt;br&gt;• &lt;b&gt;Tháng T-2&lt;/b&gt; → ewClassT2&lt;/div&gt;" vertex="1">
+          <mxGeometry height="216" width="260" x="50" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="t-src-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#FFFFFF;" value="NGUỒN MỚI" vertex="1">
+          <mxGeometry height="26" width="102" x="198" y="588" as="geometry" />
+        </mxCell>
+        <mxCell id="t-batch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2.5;spacing=12;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 17px; color: #0F172A;&quot;&gt;Java Spring Batch&lt;br&gt;→ EB_DMPS_REQUEST&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #FDE68A; margin: 8px 0;&quot;&gt;&lt;div style=&quot;font-size: 14px; color: #1E293B; text-align: left; line-height: 1.6;&quot;&gt;• &lt;b&gt;LEFT JOIN&lt;/b&gt; bảng kết quả &lt;b&gt;DE_MODEL_EW_EB_RESULT&lt;/b&gt;&lt;br&gt;• Map &lt;b style=&quot;color: #059669;&quot;&gt;ewClassT1&lt;/b&gt; (T-1) &amp;amp; &lt;b style=&quot;color: #059669;&quot;&gt;ewClassT2&lt;/b&gt; (T-2)&lt;br&gt;• Không lấy &lt;code&gt;ewClassT&lt;/code&gt; từ đầu vào nữa&lt;/div&gt;" vertex="1">
+          <mxGeometry height="296" width="320" x="360" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="t-batch-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D97706;strokeColor=none;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#FFFFFF;" value="CR - UPDATE" vertex="1">
+          <mxGeometry height="26" width="108" x="562" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="t-dmps-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#059669;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="332" width="800" x="730" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="t-dmps-lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15.5;fontStyle=1;fontColor=#065F46;" value="Job DMPS (Pipeline phê duyệt Batch EB)" vertex="1">
+          <mxGeometry height="28" width="420" x="750" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t-model" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#2563EB;strokeWidth=2;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: #0F172A;&quot;&gt;1. Chấm điểm Mô hình&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #A7F3D0; margin: 6px 0;&quot;&gt;&lt;span style=&quot;font-size: 13.5px; color: #1E293B;&quot;&gt;Chấm mô hình Early Warning (EW) kỳ hiện tại (&lt;b&gt;tháng T&lt;/b&gt;) → lưu &lt;b&gt;DE_MODEL_EW_EB_RESULT&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="176" width="234" x="750" y="544" as="geometry" />
+        </mxCell>
+        <mxCell id="t-map-pill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=13.5;fontColor=#FFFFFF;spacing=8;" value="&lt;b&gt;CR - MAP TRỰC TIẾP TRÊN DMPS:&lt;/b&gt; Kết quả EW tháng T → &lt;code&gt;EWData.ewClassT&lt;/code&gt; (vùng dữ liệu Policy)" vertex="1">
+          <mxGeometry height="54" width="760" x="750" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="t-policy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=2.5;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: #065F46;&quot;&gt;2. Duyệt Policy&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #A7F3D0; margin: 6px 0;&quot;&gt;&lt;div style=&quot;font-size: 13.5px; color: #064E3B; text-align: left; line-height: 1.5;&quot;&gt;• &lt;b&gt;ewClassT&lt;/b&gt;: nhận trực tiếp từ bước Model EW&lt;br&gt;• &lt;b&gt;ewClassT1, T2&lt;/b&gt;: nhận từ EB_DMPS_REQUEST&lt;/div&gt;" vertex="1">
+          <mxGeometry height="176" width="244" x="1044" y="544" as="geometry" />
+        </mxCell>
+        <mxCell id="t-policy-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" value="CR - MAP T" vertex="1">
+          <mxGeometry height="24" width="96" x="1182" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="t-result" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#2563EB;strokeWidth=2;spacing=10;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: #0F172A;&quot;&gt;3. Kết quả cuối&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #E2E8F0; margin: 6px 0;&quot;&gt;&lt;span style=&quot;font-size: 13.5px; color: #334155;&quot;&gt;Lưu kết quả phê duyệt Batch EB&lt;/span&gt;" vertex="1">
+          <mxGeometry height="176" width="178" x="1332" y="544" as="geometry" />
+        </mxCell>
+        <mxCell id="t-arr1" edge="1" parent="1" source="t-src-new" style="endArrow=classic;html=1;strokeColor=#059669;strokeWidth=2.5;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#059669;exitX=1;exitY=0.5;entryX=0;entryY=0.68;" target="t-batch" value="T-1, T-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-arr2" edge="1" parent="1" source="t-batch" style="endArrow=classic;html=1;strokeColor=#D97706;strokeWidth=2.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="t-dmps-bg" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-arr3" edge="1" parent="1" source="t-model" style="endArrow=classic;html=1;strokeColor=#059669;strokeWidth=3;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#059669;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="t-policy" value="ewClassT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-arr4" edge="1" parent="1" source="t-policy" style="endArrow=classic;html=1;strokeColor=#2563EB;strokeWidth=2.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="t-result" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#EF4444;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="18" width="26" x="100" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-1-t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=#334155;" value="Nguồn cũ ngừng lấy (EB_BATCH.EW_CLASS_*)" vertex="1">
+          <mxGeometry height="30" width="340" x="136" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#059669;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="18" width="26" x="510" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-2-t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=#334155;" value="Thay đổi CR&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="118" x="546" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="18" width="26" x="673" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-3-t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=#334155;" value="Luồng xử lý giữ nguyên" vertex="1">
+          <mxGeometry height="30" width="220" x="709" y="866" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Jy4L-icFVrU_RBkHTNe-" name="PDT DIP">
+    <mxGraphModel dx="1570" dy="648" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="P1_FYvptWznMhSEwltQn-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="560" width="681" x="7" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="P1_FYvptWznMhSEwltQn-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#60a917;strokeColor=#2D7600;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#ffffff;" value="Decision Engine (Batch)" vertex="1">
+          <mxGeometry height="44" width="681" x="7" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#64748B;strokeWidth=2;spacing=12;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 17px; color: rgb(15, 23, 42);&quot;&gt;DMPS_REQUEST&lt;/b&gt;&lt;hr style=&quot;border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(203, 213, 225) currentcolor currentcolor; border-image: none; margin: 10px 0px;&quot;&gt;&lt;span style=&quot;font-size: 14.5px; color: rgb(51, 65, 85);&quot;&gt;Bảng dữ liệu JSON đầu vào được build dựa trên các bảng nguồn&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="210" x="30" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s2-job" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2.5;spacing=16;fontFamily=Helvetica;verticalAlign=top;" value="&lt;div&gt;&lt;b style=&quot;font-size: 18px; color: rgb(15, 23, 42);&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;b style=&quot;font-size: 18px; color: rgb(15, 23, 42);&quot;&gt;&lt;div&gt;&lt;b style=&quot;font-size: 18px; color: rgb(15, 23, 42);&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;Job DMPS (Luồng 1)&lt;br&gt;&lt;span style=&quot;color: rgb(37, 99, 235);&quot;&gt;STPBatchPreBureau&lt;/span&gt;&lt;/b&gt;&lt;hr style=&quot;border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(253, 230, 138) currentcolor currentcolor; border-image: none; margin: 10px 0px;&quot;&gt;&lt;div style=&quot;font-size: 14.5px; color: rgb(30, 41, 59); text-align: left; line-height: 1.65;&quot;&gt;1. Đọc &lt;b&gt;DMPS_REQUEST&lt;/b&gt; &amp;amp; chạy phê duyệt lô&lt;br&gt;2. Ghi các bảng kết quả hiện có&lt;br&gt;3. &lt;b style=&quot;color: rgb(5, 150, 105);&quot;&gt;[NEW] Ghi dữ liệu TSĐB&lt;/b&gt; vào bảng &lt;code&gt;BATCH_EXISTING_LIMIT_DETAIL&lt;/code&gt;&lt;br&gt;4. &lt;b style=&quot;color: rgb(217, 119, 6);&quot;&gt;[NEW] Insert 1 bản ghi cờ&lt;/b&gt; vào &lt;code&gt;BATCH_OBSERVER&lt;/code&gt; sau khi hoàn tất&lt;/div&gt;" vertex="1">
+          <mxGeometry height="390" width="354" x="296" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="s2-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D97706;strokeColor=none;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#FFFFFF;" value="CẬP NHẬT" vertex="1">
+          <mxGeometry height="26" width="112" x="527" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="560" width="414" x="716" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-hdr" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#2563EB;strokeColor=none;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" value="Tầng Lưu trữ Kết quả (Oracle DB)" vertex="1">
+          <mxGeometry height="44" width="414" x="716" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-old" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.8;spacing=12;fontFamily=Helvetica;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 16px; color: #0F172A;&quot;&gt;Các bảng kết quả hiện có&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #E2E8F0; margin: 6px 0;&quot;&gt;&lt;span style=&quot;font-size: 14px; color: #475569;&quot;&gt;Kết quả phê duyệt Khúc 1 &amp;amp; danh sách hồ sơ cần hỏi tin CIC&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="374" x="736" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-old-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#64748B;strokeColor=none;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" value="HIỆN CÓ" vertex="1">
+          <mxGeometry height="24" width="76" x="1020" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-new-tbl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=2.5;spacing=12;fontFamily=Helvetica;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 16px; color: rgb(6, 95, 70);&quot;&gt;BATCH_EXISTING_LIMIT_DETAIL&lt;/b&gt;&lt;hr style=&quot;border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(167, 243, 208) currentcolor currentcolor; border-image: none; margin: 6px 0px;&quot;&gt;&lt;div style=&quot;font-size: 14px; color: rgb(6, 78, 59); line-height: 1.55;&quot;&gt;• Bảng kết quả đầu ra bổ sung sau luồng 1&lt;br&gt;• Chứa thông tin &lt;b&gt;Tài sản bảo đảm (TSĐB)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="374" x="736" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-new-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" value="NEW TABLE" vertex="1">
+          <mxGeometry height="24" width="96" x="1002" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-obs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=2.5;spacing=12;fontFamily=Helvetica;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 16px; color: #92400E;&quot;&gt;BATCH_OBSERVER&lt;/b&gt;&lt;hr style=&quot;border: 0; border-top: 1px solid #FDE68A; margin: 6px 0;&quot;&gt;&lt;div style=&quot;font-size: 14px; color: #78350F; line-height: 1.55;&quot;&gt;• Tạo &lt;b&gt;01 bản ghi cờ nhận diện&lt;/b&gt; ngay khi &lt;code&gt;STPBatchPreBureau&lt;/code&gt; chạy xong&lt;br&gt;• Đảm bảo dữ liệu đã ghi đủ trước khi khai thác&lt;/div&gt;" vertex="1">
+          <mxGeometry height="148" width="374" x="736" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-obs-badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D97706;strokeColor=none;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" value="NEW FLAG" vertex="1">
+          <mxGeometry height="24" width="90" x="1008" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="s4-consumer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;spacing=14;fontFamily=Helvetica;verticalAlign=top;" value="&lt;b style=&quot;font-size: 17px; color: rgb(15, 23, 42);&quot;&gt;Bên Khai thác dữ liệu&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 13.5px; color: rgb(71, 85, 105);&quot;&gt;(Dữ liệu lớn ETL về)&lt;/span&gt;&lt;hr style=&quot;border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(203, 213, 225) currentcolor currentcolor; border-image: none; margin: 10px 0px;&quot;&gt;&lt;div style=&quot;font-size: 14.5px; color: rgb(30, 41, 59); text-align: left; line-height: 1.6;&quot;&gt;&lt;b style=&quot;color: rgb(217, 119, 6);&quot;&gt;Bước 1:&lt;/b&gt; Kiểm tra cờ hoàn tất trên &lt;code&gt;BATCH_OBSERVER&lt;/code&gt;&lt;br&gt;&lt;br&gt;&lt;b style=&quot;color: rgb(5, 150, 105);&quot;&gt;Bước 2:&lt;/b&gt; Chủ động kéo dữ liệu từ &lt;code&gt;BATCH_EXISTING_LIMIT_DETAIL&lt;/code&gt; &amp;amp; các bảng kết quả khác&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="250" x="1199" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-1" edge="1" parent="1" source="s1-input" style="endArrow=classic;html=1;strokeColor=#64748B;strokeWidth=2.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="s2-job" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-2a" edge="1" parent="1" source="s2-job" style="endArrow=classic;html=1;strokeColor=#64748B;strokeWidth=2;exitX=1;exitY=0.2;entryX=0;entryY=0.5;" target="s3-old" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-2b" edge="1" parent="1" source="s2-job" style="endArrow=classic;html=1;strokeColor=#059669;strokeWidth=2.5;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#059669;exitX=1.005;exitY=0.536;entryX=0;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="s3-new-tbl" value="Ghi TSĐB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-2c" edge="1" parent="1" source="s2-job" style="endArrow=classic;html=1;strokeColor=#D97706;strokeWidth=2.5;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#D97706;exitX=1;exitY=0.88;entryX=0;entryY=0.5;" target="s3-obs" value="Ghi cờ xong">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-3a" edge="1" parent="1" source="s3-obs" style="endArrow=classic;html=1;strokeColor=#D97706;strokeWidth=2.5;dashed=1;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#D97706;exitX=1;exitY=0.5;entryX=0;entryY=0.82;" target="s4-consumer" value="1. Check cờ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-3b" edge="1" parent="1" source="s3-new-tbl" style="endArrow=classic;html=1;strokeColor=#059669;strokeWidth=2.5;fontFamily=Helvetica;fontSize=12.5;fontStyle=1;fontColor=#059669;exitX=1;exitY=0.5;entryX=0;entryY=0.45;" target="s4-consumer" value="2. Kéo dữ liệu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P1_FYvptWznMhSEwltQn-55" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="30" width="660" x="8" y="708" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-1" parent="P1_FYvptWznMhSEwltQn-55" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="18" width="26" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-1-t" parent="P1_FYvptWznMhSEwltQn-55" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=14.5;fontColor=#334155;" value="Bảng kết quả bổ sung mới&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="420" x="36" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-2" parent="P1_FYvptWznMhSEwltQn-55" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="18" width="26" x="255" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-2-t" parent="P1_FYvptWznMhSEwltQn-55" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=14.5;fontColor=#334155;" value="Cập nhật" vertex="1">
+          <mxGeometry height="30" width="83" x="291" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-3" parent="P1_FYvptWznMhSEwltQn-55" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="18" width="26" x="404" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-3-t" parent="P1_FYvptWznMhSEwltQn-55" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=14.5;fontColor=#334155;" value="Bên khai thác kéo dữ liệu" vertex="1">
+          <mxGeometry height="30" width="220" x="440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
