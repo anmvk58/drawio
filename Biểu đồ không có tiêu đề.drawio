@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36" pages="3">
+<mxfile host="app.diagrams.net" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36" pages="5">
   <diagram name="High Level Design" id="fc2ac565-0d4e-3f0d-88b0-a54af1634ed7">
     <mxGraphModel dx="3318" dy="1872" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1.5" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
       <root>
@@ -1350,6 +1350,174 @@
           <mxGeometry relative="1" x="-0.8084" y="2" as="geometry">
             <mxPoint x="-12" y="-2" as="offset" />
           </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="OUWyeJVh3VDNTt8E83a0" name="Page-4">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;roundedPerimeter=1;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="195" width="783" x="-129" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=50;" value="&lt;b&gt;&lt;font face=&quot;Tahoma&quot;&gt;HIỆN TRẠNG (As-Is)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="158" x="-114" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-12" edge="1" parent="1" source="gK4cyXrUBJyMLF18U6L6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#004C99;" target="gK4cyXrUBJyMLF18U6L6-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;strokeColor=#7EA6E0;" value="" vertex="1">
+          <mxGeometry height="124.5" width="189" x="-102" y="236.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-5" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;rounded=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#dae8fc;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="35.5" width="41" x="-28" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" value="DE RAW Staging DB" vertex="1">
+          <mxGeometry height="30" width="172" x="-93.5" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;7 Bảng dữ liệu nguồn&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="172" x="-93.5" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-14" edge="1" parent="1" source="gK4cyXrUBJyMLF18U6L6-8" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#004C99;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="gK4cyXrUBJyMLF18U6L6-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;strokeColor=#7EA6E0;" value="" vertex="1">
+          <mxGeometry height="124.5" width="189" x="432" y="236.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-16" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.batchcompute;rounded=1;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="35.5" width="34.61" x="509.20000000000005" y="247" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-17" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="124.5" width="189" x="168.5" y="236.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-8" parent="gK4cyXrUBJyMLF18U6L6-17" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;strokeColor=#7EA6E0;" value="" vertex="1">
+          <mxGeometry height="124.5" width="189" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-9" parent="gK4cyXrUBJyMLF18U6L6-17" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.android;fillColor=#EE472A;gradientColor=none;labelPerimeter=1;rounded=1;strokeColor=#6c8ebf;fontFamily=Helvetica;fontSize=12;fontColor=default;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="35.5" width="31.06" x="78.97" y="14.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-10" parent="gK4cyXrUBJyMLF18U6L6-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" value="JAVA Spring Batch" vertex="1">
+          <mxGeometry height="30" width="172" x="8.5" y="55.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-11" parent="gK4cyXrUBJyMLF18U6L6-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Chạy build JSON Object&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="172" x="8.5" y="83.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" value="Decision Engine" vertex="1">
+          <mxGeometry height="30" width="172" x="440.51" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="gK4cyXrUBJyMLF18U6L6-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Chạy luồng Batch&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="172" x="440.51" y="320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="lJtQwnTTxfqvBgwCKWXb" name="Trang-5">
+    <mxGraphModel dx="1570" dy="648" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="asis-container" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EEF2F7;strokeColor=#CBD5E1;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="226" width="1040" x="40" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-pill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#64748B;strokeColor=none;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#FFFFFF;" value="HIỆN TRẠNG (As-Is)" vertex="1">
+          <mxGeometry height="28" width="176" x="64" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-db" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=20;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: rgb(15, 23, 42);&quot;&gt;DE RAW Staging DB&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;7 Bảng dữ liệu nguồn&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="146" width="290" x="64" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-db-icon" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="44" width="36" x="191" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-batch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=16;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: rgb(15, 23, 42);&quot;&gt;JAVA Spring Batch&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Chạy&amp;nbsp;Build JSON Object&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="146" width="290" x="415" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-batch-icon" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontFamily=Courier New;fontSize=15;fontStyle=1;fontColor=#2563EB;" value="&amp;lt;/&amp;gt;" vertex="1">
+          <mxGeometry height="44" width="44" x="538" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-output" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=20;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: rgb(15, 23, 42);&quot;&gt;Decision Engine&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Chạy luồng Batch&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="146" width="290" x="766" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-arrow-1" edge="1" parent="1" source="asis-db" style="endArrow=classic;html=1;rounded=0;strokeColor=#64748B;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="asis-batch" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry" />
+        </mxCell>
+        <mxCell id="asis-arrow-2" edge="1" parent="1" source="asis-batch" style="endArrow=classic;html=1;rounded=0;strokeColor=#64748B;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="asis-output" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-container" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EFF6FF;strokeColor=#93C5FD;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="240" width="1040" x="40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-pill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#FFFFFF;" value="MỤC TIÊU SAU CR (To-Be)" vertex="1">
+          <mxGeometry height="28" width="220" x="64" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-db" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="162" width="290" x="64" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-db-icon" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=6;fillColor=#F8FAFC;strokeColor=#334155;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry height="32" width="24" x="90" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-db-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#0F172A;" value="Oracle Database" vertex="1">
+          <mxGeometry height="28" width="190" x="124" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-db-row1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FEF3C7;strokeColor=none;align=left;spacingLeft=10;fontFamily=Helvetica;fontSize=13;fontColor=#0F172A;" value="&lt;b&gt;1 Bảng hiện có&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="262" x="78" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-badge-alter" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D97706;strokeColor=none;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#FFFFFF;" value="Bổ sung thêm cột" vertex="1">
+          <mxGeometry height="24" width="110" x="220" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-db-row2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#D1FAE5;strokeColor=none;align=left;spacingLeft=10;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#0F172A;" value="+ 1 Bảng mới" vertex="1">
+          <mxGeometry height="40" width="262" x="78" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-badge-new" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#059669;strokeColor=none;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#FFFFFF;" value="Thêm mới" vertex="1">
+          <mxGeometry height="24" width="70" x="260" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-batch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;verticalAlign=bottom;spacingBottom=16;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: rgb(15, 23, 42);&quot;&gt;JAVA Spring Batch&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Sửa lệnh SQL Build JSON mới&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="162" width="290" x="415" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-batch-icon" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;fontFamily=Courier New;fontSize=15;fontStyle=1;fontColor=#D97706;" value="&amp;lt;/&amp;gt;" vertex="1">
+          <mxGeometry height="44" width="44" x="538" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-badge-update" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D97706;strokeColor=none;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#FFFFFF;" value="UPDATE" vertex="1">
+          <mxGeometry height="24" width="76" x="618" y="408" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-arrow-1" edge="1" parent="1" source="tobe-db" style="endArrow=classic;html=1;rounded=0;strokeColor=#64748B;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tobe-batch" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tobe-arrow-2" edge="1" parent="1" source="tobe-batch" style="endArrow=classic;html=1;rounded=0;strokeColor=#059669;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="766" y="479" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0yK-rD39neN7-QdPqR8j-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="26" width="540" x="37" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-dot-1" parent="0yK-rD39neN7-QdPqR8j-1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#475569;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="14" width="14" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-txt-1" parent="0yK-rD39neN7-QdPqR8j-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=13;fontColor=#334155;" value="Thành phần hiện có" vertex="1">
+          <mxGeometry height="26" width="150" x="22" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-dot-2" parent="0yK-rD39neN7-QdPqR8j-1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D97706;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="14" width="14" x="210" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-txt-2" parent="0yK-rD39neN7-QdPqR8j-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=13;fontColor=#334155;" value="Chỉnh sửa" vertex="1">
+          <mxGeometry height="26" width="210" x="232" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-dot-3" parent="0yK-rD39neN7-QdPqR8j-1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#059669;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="14" width="14" x="358" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-txt-3" parent="0yK-rD39neN7-QdPqR8j-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=13;fontColor=#334155;" value="Bổ sung mới (NEW)" vertex="1">
+          <mxGeometry height="26" width="160" x="380" as="geometry" />
+        </mxCell>
+        <mxCell id="oOqOIiYVICudg1UQZMkC-1" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.batchcompute;rounded=1;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44" width="42.9" x="889.55" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="XLLrrM0HxCDFh2KNCdjj-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=20;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size: 16px; color: rgb(15, 23, 42);&quot;&gt;Decision Engine&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Chạy luồng Batch&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="162" width="290" x="766" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="XLLrrM0HxCDFh2KNCdjj-4" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.batchcompute;rounded=1;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44" width="42.9" x="889.55" y="421" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
